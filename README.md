@@ -205,6 +205,18 @@ Responsável pela interface utilizada pelo usuário.
 
 No projeto, o frontend disponibiliza as informações e funcionalidades para usuários e administradores.
 
+## Diagramas
+
+### Diagrama de classes
+
+![Diagrama de classes](diagrams/diagrama-classes.png)
+
+### Diagrama de casos de uso
+
+![Diagrama de casos de uso](diagrams/diagrama-casos-de-uso.png)
+
+O arquivo editável é o [diagramas.drawio](diagrams/diagramas.drawio), que abre em [app.diagrams.net](https://app.diagrams.net).
+
 ## Supervisório
 
 O projeto possui integração com o ScadaBR para supervisão do processo industrial.
