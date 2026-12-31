@@ -215,8 +215,6 @@ No projeto, o frontend disponibiliza as informações e funcionalidades para usu
 
 ![Diagrama de casos de uso](diagrams/diagrama-casos-de-uso.png)
 
-O arquivo editável é o [diagramas.drawio](diagrams/diagramas.drawio), que abre em [app.diagrams.net](https://app.diagrams.net).
-
 ## Supervisório
 
 O projeto possui integração com o ScadaBR para supervisão do processo industrial.
