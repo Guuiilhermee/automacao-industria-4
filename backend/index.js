@@ -54,7 +54,7 @@ const criarAdmInicialSeNaoExistir = async () => {
 }
 
 // SERVER
-conn.sync({ alter: true })
+conn.sync()
 .then(async () => {
     console.log('Tabelas (peca e usuario) sincronizadas com sucesso no MySQL!')
     await criarAdmInicialSeNaoExistir()
